@@ -1,27 +1,338 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.4">
-  <style type="text/css">
-    body {background-color: #f6f9fb}
-    p.p2 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #0d121f; -webkit-text-stroke: #0d121f}
-    li.li3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #3d28de; -webkit-text-stroke: #3d28de}
-    span.s1 {font-kerning: none; background-color: #ffffff}
-    span.s2 {background-color: #ffffff; -webkit-text-stroke: 0px #000000}
-    span.s3 {font-kerning: none}
-    ul.ul1 {list-style-type: disc}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IrieFit — Legal &amp; Support</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f0f4f8;
+      color: #0f172a;
+      margin: 0;
+      padding: 48px 20px;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+      border-radius: 20px;
+      padding: 52px 56px;
+      margin-bottom: 32px;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 280px;
+      height: 280px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 50%;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      bottom: -80px;
+      right: 80px;
+      width: 200px;
+      height: 200px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 50%;
+    }
+
+    .app-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .app-badge::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      background: #86efac;
+      border-radius: 50%;
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: 42px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero p {
+      margin: 0;
+      font-size: 16px;
+      color: rgba(255,255,255,0.8);
+      max-width: 480px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── Cards ── */
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px 30px;
+      box-shadow: 0 4px 24px rgba(15, 23, 42, 0.07);
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      border: 1px solid #e8edf2;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 36px rgba(79, 70, 229, 0.13);
+      border-color: #c7d2fe;
+    }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+
+    .card-icon.purple { background: linear-gradient(135deg, #eef2ff, #ede9fe); }
+    .card-icon.blue   { background: linear-gradient(135deg, #eff6ff, #dbeafe); }
+
+    .card h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: #64748b;
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #4f46e5;
+      margin-top: 4px;
+    }
+
+    .card-link::after {
+      content: "→";
+      transition: transform 0.15s ease;
+    }
+
+    .card:hover .card-link::after {
+      transform: translateX(3px);
+    }
+
+    /* ── Info strip ── */
+    .info-strip {
+      background: white;
+      border-radius: 16px;
+      padding: 28px 32px;
+      box-shadow: 0 4px 24px rgba(15, 23, 42, 0.07);
+      border: 1px solid #e8edf2;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .info-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .info-item label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #94a3b8;
+    }
+
+    .info-item span {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    /* ── Contact ── */
+    .contact {
+      background: white;
+      border-radius: 16px;
+      padding: 32px 36px;
+      box-shadow: 0 4px 24px rgba(15, 23, 42, 0.07);
+      border: 1px solid #e8edf2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .contact-text h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .contact-text p {
+      margin: 0;
+      font-size: 14px;
+      color: #64748b;
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 12px 22px;
+      border-radius: 10px;
+      white-space: nowrap;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+
+    .contact-btn:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    footer a {
+      color: #4f46e5;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 32px 24px; }
+      .hero h1 { font-size: 30px; }
+      .cards { grid-template-columns: 1fr; }
+      .info-strip { grid-template-columns: 1fr; gap: 16px; }
+      .contact { flex-direction: column; align-items: flex-start; }
+    }
   </style>
 </head>
 <body>
-<h1 style="margin: 0.0px 0.0px 21.4px 0.0px; font: 32.0px 'Helvetica Neue'; color: #0d121f; -webkit-text-stroke: #0d121f"><span class="s1"><b>IrieFit Legal</b><b></b></span></h1>
-<p class="p2"><span class="s1">Official legal and support pages for IrIeFit.</span></p>
-<ul class="ul1">
-  <li class="li3"><span class="s2"><a href="/privacy.html"><span class="s3">Privacy Policy</span></a></span></li>
-  <li class="li3"><span class="s2"><a href="/terms.html"><span class="s3">Terms of Use</span></a></span></li>
-</ul>
+  <div class="wrap">
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="app-badge">IrieFit</div>
+      <h1>Legal &amp; Support</h1>
+      <p>Official policies, terms, and support resources for the IrieFit app on iOS and Android.</p>
+    </div>
+
+    <!-- Document cards -->
+    <div class="cards">
+      <a href="privacy-policy.html" class="card">
+        <div class="card-icon purple">🔒</div>
+        <h2>Privacy Policy</h2>
+        <p>How we collect, use, store, and protect your personal data — including workout history, physique photos, health data, and subscription information.</p>
+        <span class="card-link">Read Privacy Policy</span>
+      </a>
+
+      <a href="terms-of-use.html" class="card">
+        <div class="card-icon blue">📄</div>
+        <h2>Terms of Use</h2>
+        <p>The rules and agreements that govern your use of IrieFit, including subscriptions, user content, acceptable use, and liability.</p>
+        <span class="card-link">Read Terms of Use</span>
+      </a>
+    </div>
+
+    <!-- Meta strip -->
+    <div class="info-strip">
+      <div class="info-item">
+        <label>Effective Date</label>
+        <span>April 7, 2026</span>
+      </div>
+      <div class="info-item">
+        <label>Platforms</label>
+        <span>iOS &amp; Android</span>
+      </div>
+      <div class="info-item">
+        <label>Last Updated</label>
+        <span>April 2026</span>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact">
+      <div class="contact-text">
+        <h3>Questions or requests?</h3>
+        <p>For privacy requests, account deletion, legal questions, or general support — reach out directly.</p>
+      </div>
+      <a href="mailto:support@iriefitwell.com" class="contact-btn">
+        ✉ Contact Support
+      </a>
+    </div>
+
+    <footer>
+      &copy; 2026 IrieFit. All rights reserved. &nbsp;·&nbsp;
+      <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp;
+      <a href="terms-of-use.html">Terms of Use</a>
+    </footer>
+
+  </div>
 </body>
 </html>
