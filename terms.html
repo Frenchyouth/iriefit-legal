@@ -3,117 +3,438 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IrieFit Terms of Use</title>
+  <title>IrieFit — Terms of Use</title>
   <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f0f4f8;
       color: #0f172a;
       margin: 0;
-      padding: 40px 20px;
-      line-height: 1.7;
+      padding: 48px 20px;
+      line-height: 1.75;
     }
+
     .wrap {
-      max-width: 840px;
+      max-width: 860px;
       margin: 0 auto;
-      background: white;
-      border-radius: 16px;
-      padding: 36px;
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 52px 56px;
+      box-shadow: 0 8px 40px rgba(15, 23, 42, 0.09);
     }
-    h1, h2 {
+
+    .header {
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 28px;
+      margin-bottom: 36px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+      color: white;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
       color: #0f172a;
     }
-    h1 {
-      margin-top: 0;
-      font-size: 34px;
+
+    .meta {
+      font-size: 14px;
+      color: #64748b;
     }
+
     h2 {
-      margin-top: 28px;
-      font-size: 20px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 40px 0 12px;
+      padding-left: 14px;
+      border-left: 4px solid #4f46e5;
     }
-    p, li {
+
+    p {
       color: #334155;
+      margin: 0 0 14px;
     }
+
+    ul {
+      color: #334155;
+      padding-left: 22px;
+      margin: 8px 0 14px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong {
+      color: #1e293b;
+    }
+
+    .callout {
+      background: #f8faff;
+      border: 1px solid #e0e7ff;
+      border-left: 4px solid #4f46e5;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      color: #374151;
+    }
+
+    .callout strong {
+      color: #4338ca;
+    }
+
+    .warning-callout {
+      background: #fff8f1;
+      border: 1px solid #fed7aa;
+      border-left: 4px solid #f97316;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      color: #374151;
+    }
+
+    .warning-callout strong {
+      color: #c2410c;
+    }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 14px 0;
+    }
+
+    .platform-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .platform-card strong {
+      display: block;
+      color: #0f172a;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .platform-card span {
+      font-size: 13px;
+      color: #64748b;
+    }
+
+    .section-note {
+      font-size: 13px;
+      color: #64748b;
+      font-style: italic;
+      margin-top: 8px;
+    }
+
     a {
       color: #4f46e5;
       text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, #eef2ff 0%, #f5f3ff 100%);
+      border: 1px solid #c7d2fe;
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-top: 16px;
+    }
+
+    .contact-box p {
+      margin: 0 0 8px;
+      color: #4338ca;
+      font-weight: 600;
+    }
+
+    .contact-box a {
+      font-size: 16px;
+      color: #4f46e5;
+    }
+
+    .apple-notice {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #4b5563;
+    }
+
+    .apple-notice strong {
+      color: #111827;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 640px) {
+      .wrap { padding: 28px 22px; }
+      h1 { font-size: 26px; }
+      .platform-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>IrieFit Terms of Use</h1>
-    <p><strong>Effective Date:</strong> April 7, 2026</p>
 
+    <div class="header">
+      <div class="badge">Legal</div>
+      <h1>IrieFit Terms of Use</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> April 7, 2026 &nbsp;·&nbsp;
+        <strong>Last Updated:</strong> April 2026
+      </p>
+      <p style="margin:0; color:#64748b; font-size:15px;">
+        By downloading, accessing, or using IrieFit, you agree to these Terms of Use.
+        If you do not agree, please do not use the app. These Terms apply to all users
+        of IrieFit on iOS, Android, and any related platforms.
+      </p>
+    </div>
+
+    <!-- 1 -->
+    <h2>1. About IrieFit</h2>
     <p>
-      By downloading, accessing, or using IrieFit, you agree to these Terms of Use.
-      If you do not agree, do not use the app.
+      IrieFit is a personal fitness application that provides workout tracking, training analytics,
+      physique progress logging, routine management, exercise guidance, and related wellness features
+      for personal use. The app is operated by IrieFit ("we," "our," or "us").
     </p>
 
-    <h2>1. Use of the App</h2>
+    <!-- 2 -->
+    <h2>2. Eligibility</h2>
     <p>
-      IrieFit provides fitness, wellness, training, analytics, and related progress features for informational
-      and personal use. You are responsible for how you use the app and any decisions made based on its content or data.
+      You must be at least <strong>13 years old</strong> to use IrieFit. By using the app, you confirm
+      that you meet this age requirement. Users between 13 and 18 should have parental or guardian
+      consent before using the app. We do not knowingly permit accounts for users under 13.
     </p>
 
-    <h2>2. No Medical Advice</h2>
+    <!-- 3 -->
+    <h2>3. No Medical Advice</h2>
+    <div class="warning-callout">
+      <strong>Important:</strong> IrieFit is not a medical service. Nothing in the app constitutes medical
+      advice, diagnosis, or treatment of any kind.
+    </div>
     <p>
-      IrieFit does not provide medical advice, diagnosis, or treatment. Always consult a qualified professional
-      before making health, exercise, nutrition, or medical decisions.
+      All workout plans, exercise guidance, analytics, and fitness content are for informational and
+      personal use only. Always consult a qualified healthcare or fitness professional before beginning
+      a new exercise program, especially if you have a health condition, injury, or other medical concern.
+      IrieFit is not responsible for any injury, health event, or adverse outcome resulting from use of
+      the app.
     </p>
 
-    <h2>3. Accounts</h2>
+    <!-- 4 -->
+    <h2>4. Your Account</h2>
     <p>
-      You are responsible for maintaining the confidentiality of your account credentials and for all activity under your account.
+      To access certain features, you must create an account. You are responsible for:
     </p>
-
-    <h2>4. Subscriptions</h2>
-    <p>
-      Certain features may require a paid subscription. Billing, renewal, cancellation, and refund handling are governed
-      by Apple’s App Store rules and policies.
-    </p>
-
-    <h2>5. User Content</h2>
-    <p>
-      You retain ownership of content you upload, including physique photos and notes. By using the app, you grant us
-      a limited right to process and store that content solely for providing app functionality.
-    </p>
-
-    <h2>6. Acceptable Use</h2>
     <ul>
-      <li>Do not misuse, reverse engineer, disrupt, or abuse the app or services</li>
-      <li>Do not upload unlawful or harmful content</li>
-      <li>Do not attempt unauthorized access to accounts, servers, or systems</li>
+      <li>Keeping your login credentials confidential</li>
+      <li>All activity that occurs under your account</li>
+      <li>Providing accurate and current account information</li>
+      <li>Notifying us promptly if you suspect unauthorized access</li>
     </ul>
-
-    <h2>7. Termination</h2>
     <p>
-      We may suspend or terminate access if you violate these Terms or if continued access poses risk to the app or other users.
+      You may not share, sell, or transfer your account to another person.
     </p>
 
-    <h2>8. Disclaimers</h2>
+    <!-- 5 -->
+    <h2>5. Subscriptions &amp; In-App Purchases</h2>
     <p>
-      The app is provided “as is” and “as available” without warranties of any kind, to the fullest extent permitted by law.
+      IrieFit offers free and premium subscription tiers. Premium features require a paid subscription,
+      which auto-renews unless cancelled before the renewal date.
+    </p>
+    <div class="platform-grid">
+      <div class="platform-card">
+        <strong>iOS — Apple App Store</strong>
+        <span>Billing, renewal, cancellation, and refunds are governed by Apple's payment and subscription policies. Manage at: Settings → [Your Name] → Subscriptions.</span>
+      </div>
+      <div class="platform-card">
+        <strong>Android — Google Play</strong>
+        <span>Billing, renewal, cancellation, and refunds are governed by Google Play's policies. Manage at: Google Play → Profile → Payments &amp; subscriptions → Subscriptions.</span>
+      </div>
+    </div>
+    <ul>
+      <li>Subscriptions auto-renew unless cancelled at least 24 hours before the renewal date</li>
+      <li>No refunds are issued for partial subscription periods, except where required by law</li>
+      <li>Pricing may vary by region and is displayed at the time of purchase</li>
+      <li>We reserve the right to change pricing with reasonable notice</li>
+    </ul>
+    <p class="section-note">
+      We do not store or have access to your payment card information. All transactions are handled by
+      Apple or Google.
     </p>
 
-    <h2>9. Limitation of Liability</h2>
+    <!-- 6 -->
+    <h2>6. User Content</h2>
     <p>
-      To the fullest extent permitted by law, Evolvra and its operators are not liable for indirect, incidental,
-      consequential, special, or punitive damages arising from your use of the app.
+      You retain full ownership of content you upload to IrieFit, including progress photos, workout
+      notes, and any other personal data you submit.
+    </p>
+    <p>
+      By uploading content, you grant IrieFit a limited, non-exclusive, royalty-free license to store,
+      process, and display that content solely for the purpose of delivering app functionality to you.
+      We do not use your personal content for advertising, training AI models, or sharing with third parties
+      beyond what is described in our Privacy Policy.
+    </p>
+    <p>
+      You are responsible for ensuring that any content you upload does not violate the rights of others
+      or any applicable law.
     </p>
 
-    <h2>10. Changes</h2>
+    <!-- 7 -->
+    <h2>7. Acceptable Use</h2>
+    <p>When using IrieFit, you agree not to:</p>
+    <ul>
+      <li>Upload or share content that is unlawful, harmful, harassing, defamatory, or obscene</li>
+      <li>Attempt to reverse engineer, decompile, or extract the source code of the app</li>
+      <li>Use automated tools, bots, or scripts to access or scrape app data</li>
+      <li>Attempt to gain unauthorized access to any account, server, or system</li>
+      <li>Interfere with or disrupt the operation of the app or its infrastructure</li>
+      <li>Use the app for any commercial purpose without our written permission</li>
+      <li>Impersonate any person or misrepresent your identity</li>
+      <li>Circumvent, disable, or interfere with security features of the app</li>
+    </ul>
     <p>
-      We may update these Terms from time to time. Continued use of the app after updates means you accept the revised Terms.
+      Violation of these terms may result in immediate suspension or termination of your account.
     </p>
 
-    <h2>11. Contact</h2>
+    <!-- 8 -->
+    <h2>8. Intellectual Property</h2>
     <p>
-      For legal or support questions, contact:
-      <br />
+      All content, design, software, trademarks, logos, and other materials within IrieFit — excluding
+      user-uploaded content — are owned by or licensed to IrieFit and are protected by intellectual
+      property laws. You are granted a limited, personal, non-transferable, non-sublicensable license
+      to use the app for its intended purpose.
+    </p>
+    <p>
+      You may not reproduce, distribute, modify, or create derivative works from any IrieFit content
+      without our prior written consent.
+    </p>
+
+    <!-- 9 -->
+    <h2>9. Third-Party Services &amp; Links</h2>
+    <p>
+      IrieFit integrates with third-party services (such as Apple, Google, RevenueCat, and Cloudinary)
+      to provide core functionality. Your use of those services is subject to their own terms and policies.
+      We are not responsible for the content, availability, or practices of third-party services.
+    </p>
+
+    <!-- 10 -->
+    <h2>10. Termination</h2>
+    <p>
+      We reserve the right to suspend or permanently terminate your access to IrieFit at our discretion
+      if you violate these Terms, engage in fraudulent activity, or if continued access poses a risk to
+      the app, its users, or our systems.
+    </p>
+    <p>
+      You may stop using the app and delete your account at any time. See our
+      <a href="privacy-policy.html">Privacy Policy</a> for information on data deletion.
+      Termination of your account does not automatically cancel an active subscription — manage
+      subscriptions through your platform's subscription settings (Section 5).
+    </p>
+
+    <!-- 11 -->
+    <h2>11. Disclaimers</h2>
+    <div class="callout">
+      <strong>The app is provided "as is" and "as available"</strong> without warranties of any kind,
+      express or implied, including but not limited to warranties of merchantability, fitness for a
+      particular purpose, accuracy, or non-infringement, to the fullest extent permitted by applicable law.
+    </div>
+    <p>
+      We do not warrant that the app will be uninterrupted, error-free, or free of viruses or other
+      harmful components. We reserve the right to modify, suspend, or discontinue any part of the app
+      at any time without notice.
+    </p>
+
+    <!-- 12 -->
+    <h2>12. Limitation of Liability</h2>
+    <p>
+      To the fullest extent permitted by applicable law, IrieFit and its operators, employees, and
+      affiliates shall not be liable for any indirect, incidental, special, consequential, or punitive
+      damages arising out of or related to your use of — or inability to use — the app, including but
+      not limited to loss of data, personal injury, or property damage.
+    </p>
+    <p>
+      In no event shall our total liability to you exceed the amount you paid (if any) for a subscription
+      in the twelve (12) months preceding the claim.
+    </p>
+
+    <!-- 13 -->
+    <h2>13. Governing Law</h2>
+    <p>
+      These Terms are governed by the laws of the United States, without regard to conflict of law principles.
+      Any disputes arising from these Terms or your use of IrieFit shall be resolved through good-faith
+      negotiation first, and if unresolved, through binding arbitration or the courts of competent jurisdiction
+      in the applicable state.
+    </p>
+
+    <!-- 14 — Apple required clause -->
+    <h2>14. Apple App Store — Additional Terms</h2>
+    <div class="apple-notice">
+      <strong>For users who downloaded IrieFit through the Apple App Store:</strong>
+      <p style="margin: 10px 0 0; font-size:14px;">
+        These Terms are an agreement between you and IrieFit only — not with Apple Inc. Apple is not
+        responsible for the app or its content. Apple has no obligation to provide any maintenance or
+        support for the app. In the event of any failure of the app to conform to any applicable warranty,
+        you may notify Apple and Apple will refund the purchase price (if any). To the maximum extent
+        permitted by law, Apple has no warranty obligation with respect to IrieFit. Apple is not responsible
+        for addressing any claims you or any third party have relating to the app or its use. Apple is a
+        third-party beneficiary of these Terms and may enforce them against you.
+      </p>
+    </div>
+
+    <!-- 15 -->
+    <h2>15. Changes to These Terms</h2>
+    <p>
+      We may update these Terms from time to time. When we make material changes, we will update the
+      "Last Updated" date at the top of this page. Continued use of the app after updates constitutes
+      your acceptance of the revised Terms. If you do not agree to the updated Terms, you should stop
+      using the app and delete your account.
+    </p>
+
+    <!-- 16 -->
+    <h2>16. Contact Us</h2>
+    <p>
+      For questions, concerns, or legal notices regarding these Terms, please contact:
+    </p>
+    <div class="contact-box">
+      <p>IrieFit Legal &amp; Support</p>
       <a href="mailto:support@iriefitwell.com">support@iriefitwell.com</a>
-    </p>
+    </div>
+
+    <footer>
+      &copy; 2026 IrieFit. All rights reserved. &nbsp;·&nbsp;
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </footer>
+
   </div>
 </body>
 </html>
