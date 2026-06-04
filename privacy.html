@@ -215,12 +215,36 @@
       .rights-list { grid-template-columns: 1fr; }
       .providers-grid { grid-template-columns: 1fr 1fr; }
     }
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    .logo-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.3px;
+    }
   </style>
 </head>
 <body>
   <div class="wrap">
 
     <div class="header">
+      <div class="logo-row">
+        <img src="assets/icon.png" alt="IrieFit" class="logo-mark">
+        <span class="logo-name">IrieFit</span>
+      </div>
       <div class="badge">Legal</div>
       <h1>IrieFit Privacy Policy</h1>
       <p class="meta">
