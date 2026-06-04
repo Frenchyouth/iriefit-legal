@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IrieFit — Delete Account</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f0f4f8;
+      color: #0f172a;
+      margin: 0;
+      padding: 48px 20px;
+      line-height: 1.75;
+    }
+
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 52px 56px;
+      box-shadow: 0 8px 40px rgba(15, 23, 42, 0.09);
+    }
+
+    @media (max-width: 600px) {
+      .wrap { padding: 36px 24px; }
+      body { padding: 24px 16px; }
+    }
+
+    .header {
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 28px;
+      margin-bottom: 36px;
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 18px;
+      color: white;
+      letter-spacing: -1px;
+    }
+
+    .logo-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.3px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #fef2f2;
+      color: #dc2626;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      border: 1px solid #fecaca;
+    }
+
+    .badge-success {
+      background: #f0fdf4;
+      color: #16a34a;
+      border-color: #bbf7d0;
+    }
+
+    .badge-info {
+      background: #eff6ff;
+      color: #2563eb;
+      border-color: #bfdbfe;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: #0f172a;
+    }
+
+    .meta {
+      font-size: 14px;
+      color: #64748b;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 32px 0 10px;
+      padding-left: 14px;
+      border-left: 4px solid #4f46e5;
+    }
+
+    p {
+      color: #334155;
+      margin: 0 0 14px;
+    }
+
+    ul {
+      color: #334155;
+      padding-left: 22px;
+      margin: 8px 0 14px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    .callout {
+      background: #fef9ec;
+      border: 1px solid #fde68a;
+      border-left: 4px solid #f59e0b;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 20px 0;
+      color: #374151;
+      font-size: 14px;
+    }
+
+    .callout strong { color: #92400e; }
+
+    /* ── FORM ── */
+    .form-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 28px;
+      margin-top: 28px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: #374151;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    input[type="email"] {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      font-size: 15px;
+      color: #0f172a;
+      background: #fff;
+      outline: none;
+      transition: border-color 0.15s;
+      margin-bottom: 8px;
+    }
+
+    input[type="email"]:focus { border-color: #4f46e5; }
+
+    .field-hint {
+      font-size: 13px;
+      color: #94a3b8;
+      margin-bottom: 20px;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .checkbox-row input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      min-width: 18px;
+      margin-top: 2px;
+      cursor: pointer;
+      accent-color: #4f46e5;
+    }
+
+    .checkbox-row span {
+      font-size: 14px;
+      color: #475569;
+      line-height: 1.5;
+    }
+
+    .btn-delete {
+      width: 100%;
+      padding: 15px;
+      background: #dc2626;
+      color: white;
+      border: none;
+      border-radius: 14px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s, opacity 0.15s;
+      letter-spacing: 0.02em;
+    }
+
+    .btn-delete:hover { background: #b91c1c; }
+    .btn-delete:disabled { opacity: 0.55; cursor: not-allowed; }
+
+    .spinner {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      border: 2px solid rgba(255,255,255,0.4);
+      border-top-color: white;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      vertical-align: middle;
+      margin-right: 8px;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ── STATUS PANELS ── */
+    .status-panel {
+      text-align: center;
+      padding: 20px 0 8px;
+    }
+
+    .status-icon {
+      font-size: 52px;
+      margin-bottom: 16px;
+      line-height: 1;
+    }
+
+    .status-panel h2 {
+      border: none;
+      padding: 0;
+      text-align: center;
+      font-size: 22px;
+      margin: 0 0 12px;
+    }
+
+    .status-panel p {
+      font-size: 15px;
+      max-width: 480px;
+      margin: 0 auto 16px;
+    }
+
+    .btn-back {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 28px;
+      background: #f1f5f9;
+      color: #374151;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      transition: background 0.15s;
+    }
+
+    .btn-back:hover { background: #e2e8f0; }
+
+    /* ── ERROR TEXT ── */
+    .error-msg {
+      color: #dc2626;
+      font-size: 13px;
+      margin-top: 6px;
+      display: none;
+    }
+
+    /* ── FOOTER ── */
+    .footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer p {
+      font-size: 12px;
+      color: #94a3b8;
+      margin: 0;
+    }
+
+    .footer a {
+      color: #64748b;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="logo-row">
+        <div class="logo-mark">IF</div>
+        <span class="logo-name">IrieFit</span>
+      </div>
+      <div id="badge-container"><span class="badge">Account Deletion</span></div>
+      <h1 id="page-title">Delete Your Account</h1>
+      <p class="meta" id="page-meta">Permanently delete your IrieFit account and all associated data.</p>
+    </div>
+
+    <!-- ── DEFAULT FORM STATE ── -->
+    <div id="state-form">
+      <p>If you would like to delete your IrieFit account, enter the email address associated with your account below. We will send you a confirmation link to verify your identity before deleting anything.</p>
+
+      <div class="callout">
+        <strong>Warning — this cannot be undone.</strong> Deleting your account permanently removes your profile, all workout history, personal records, streak data, physique progress photos, and subscription entitlements.
+      </div>
+
+      <h2>What gets deleted</h2>
+      <ul>
+        <li>Your profile (name, username, photo)</li>
+        <li>All workout sessions and exercise history</li>
+        <li>All personal records (PRs) and streaks</li>
+        <li>All physique progress photos</li>
+        <li>Your active subscription entitlement (no refund)</li>
+        <li>All synced health and fitness data</li>
+      </ul>
+
+      <h2>What is not deleted</h2>
+      <ul>
+        <li>Any payments already processed (contact Apple/Google for refunds)</li>
+        <li>Aggregate anonymised analytics that cannot be linked back to you</li>
+      </ul>
+
+      <div class="form-card">
+        <label for="email-input">Email address</label>
+        <input
+          type="email"
+          id="email-input"
+          placeholder="you@example.com"
+          autocomplete="email"
+          autocapitalize="none"
+        />
+        <p class="field-hint">Must match the email used to create your IrieFit account.</p>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="confirm-check" />
+          <span>I understand this action is permanent and cannot be reversed. All my data will be deleted within 30 days.</span>
+        </div>
+
+        <p class="error-msg" id="error-msg">Please check your email address and try again.</p>
+
+        <button class="btn-delete" id="submit-btn" onclick="submitRequest()">
+          Request Account Deletion
+        </button>
+      </div>
+    </div>
+
+    <!-- ── PENDING / EMAIL SENT STATE ── -->
+    <div id="state-pending" style="display:none">
+      <div class="status-panel">
+        <div class="status-icon">📬</div>
+        <span class="badge badge-info">Check Your Email</span>
+        <h2>Confirmation link sent</h2>
+        <p>
+          If an account with that email address exists, we've sent a confirmation link.
+          Click the link in the email to permanently delete your account.
+          The link expires in <strong>24 hours</strong>.
+        </p>
+        <p style="color:#94a3b8;font-size:13px">
+          Didn't receive it? Check your spam folder, or
+          <a href="/account-delete" style="color:#4f46e5;">submit another request</a>.
+        </p>
+      </div>
+    </div>
+
+    <!-- ── DELETED STATE ── -->
+    <div id="state-deleted" style="display:none">
+      <div class="status-panel">
+        <div class="status-icon">✅</div>
+        <span class="badge badge-success">Deletion Complete</span>
+        <h2>Your account has been deleted</h2>
+        <p>
+          Your IrieFit account and all associated data have been permanently deleted.
+          Thank you for using IrieFit.
+        </p>
+        <p style="color:#94a3b8;font-size:13px">
+          If you had an active subscription, please cancel it in your
+          <strong>Apple ID</strong> or <strong>Google Play</strong> account settings
+          to stop future billing.
+        </p>
+      </div>
+    </div>
+
+    <!-- ── EXPIRED STATE ── -->
+    <div id="state-expired" style="display:none">
+      <div class="status-panel">
+        <div class="status-icon">⏰</div>
+        <span class="badge">Link Expired</span>
+        <h2>Confirmation link expired</h2>
+        <p>This deletion link has expired. Links are valid for 24 hours.</p>
+        <a class="btn-back" href="/account-delete">Request a new link</a>
+      </div>
+    </div>
+
+    <!-- ── ERROR STATE ── -->
+    <div id="state-error" style="display:none">
+      <div class="status-panel">
+        <div class="status-icon">⚠️</div>
+        <span class="badge">Error</span>
+        <h2>Something went wrong</h2>
+        <p>We could not process your request. Please try again or contact support.</p>
+        <a class="btn-back" href="/account-delete">Try again</a>
+        <br />
+        <a class="btn-back" href="mailto:support@iriefitwell.com" style="margin-top:8px">Contact support</a>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>© 2025 IrieFit. All rights reserved.</p>
+      <div>
+        <a href="/privacy-policy.html">Privacy Policy</a>&nbsp;&nbsp;
+        <a href="/terms-of-use.html">Terms of Use</a>&nbsp;&nbsp;
+        <a href="mailto:support@iriefitwell.com">Support</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const API = "https://iriefit-backend-production.up.railway.app";
+
+    // Read status from URL on page load
+    (function init() {
+      const params = new URLSearchParams(window.location.search);
+      const status = params.get("status");
+      if (status === "deleted") showState("deleted");
+      else if (status === "expired") showState("expired");
+      else if (status === "error") showState("error");
+    })();
+
+    function showState(name) {
+      ["form", "pending", "deleted", "expired", "error"].forEach(function(s) {
+        document.getElementById("state-" + s).style.display = s === name ? "" : "none";
+      });
+    }
+
+    async function submitRequest() {
+      var email = document.getElementById("email-input").value.trim();
+      var checked = document.getElementById("confirm-check").checked;
+      var btn = document.getElementById("submit-btn");
+      var errEl = document.getElementById("error-msg");
+
+      errEl.style.display = "none";
+
+      if (!email || !email.includes("@")) {
+        errEl.textContent = "Please enter a valid email address.";
+        errEl.style.display = "block";
+        return;
+      }
+      if (!checked) {
+        errEl.textContent = "Please check the confirmation box to continue.";
+        errEl.style.display = "block";
+        return;
+      }
+
+      btn.disabled = true;
+      btn.innerHTML = '<span class="spinner"></span>Sending confirmation…';
+
+      try {
+        var resp = await fetch(API + "/user/request-deletion", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: email })
+        });
+
+        if (resp.ok) {
+          showState("pending");
+        } else {
+          errEl.textContent = "Something went wrong. Please try again.";
+          errEl.style.display = "block";
+          btn.disabled = false;
+          btn.innerHTML = "Request Account Deletion";
+        }
+      } catch (e) {
+        errEl.textContent = "Network error. Please check your connection and try again.";
+        errEl.style.display = "block";
+        btn.disabled = false;
+        btn.innerHTML = "Request Account Deletion";
+      }
+    }
+  </script>
+</body>
+</html>
