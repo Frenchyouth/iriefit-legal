@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legal &amp; Support — IrieFit</title>
+  <meta name="description" content="Official privacy policy, terms of use, and support resources for the IrieFit app on iOS and Android.">
+  <meta name="theme-color" content="#0A0A0F">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Legal-page specific overrides */
+    .legal-hero {
+      padding: 140px 0 80px;
+      text-align: center;
+    }
+    .legal-hero h1 {
+      font-family: var(--font-head);
+      font-size: clamp(36px, 5vw, 56px);
+      font-weight: 700;
+      letter-spacing: -1.5px;
+      margin-bottom: 16px;
+    }
+    .legal-hero p {
+      font-size: 17px;
+      color: var(--text-muted);
+      max-width: 480px;
+      margin: 0 auto 12px;
+    }
+    .legal-hero .meta {
+      font-size: 13px;
+      color: var(--text-faint);
+    }
+
+    .legal-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 var(--px) 80px;
+    }
+
+    .legal-card {
+      display: block;
+      padding: 36px 32px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-mid);
+      border-radius: var(--radius-lg);
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+      position: relative;
+      overflow: hidden;
+    }
+    .legal-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--primary), var(--gold));
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    .legal-card:hover {
+      border-color: rgba(255, 90, 31, 0.35);
+      transform: translateY(-3px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+    .legal-card:hover::before { opacity: 1; }
+
+    .legal-card-icon { font-size: 32px; margin-bottom: 16px; }
+    .legal-card h2 {
+      font-family: var(--font-head);
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .legal-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin-bottom: 20px;
+    }
+    .legal-card-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary);
+    }
+    .legal-card-arrow::after { content: '→'; }
+
+    .legal-support {
+      text-align: center;
+      padding: 48px var(--px) 80px;
+      border-top: 1px solid var(--border);
+    }
+    .legal-support h3 {
+      font-family: var(--font-head);
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .legal-support p {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+    .support-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-mid);
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--primary);
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .support-email:hover {
+      background: var(--bg-subtle);
+      border-color: rgba(255, 90, 31, 0.4);
+    }
+
+    .legal-meta {
+      text-align: center;
+      padding: 0 var(--px) 48px;
+      font-size: 13px;
+      color: var(--text-faint);
+    }
+
+    @media (max-width: 600px) {
+      .legal-cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav scrolled" id="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">
+        <img src="assets/icon.png" alt="IrieFit logo" class="nav-icon">
+        <span class="nav-logo-text">IrieFit</span>
+      </a>
+      <div class="nav-links">
+        <a href="/" class="nav-link">← Back to Home</a>
+        <a href="https://apps.apple.com/app/iriefit/id6769857373"
+           class="btn-nav" target="_blank" rel="noopener">Download</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="legal-hero">
+      <div class="container">
+        <div class="section-tag">Legal &amp; Support</div>
+        <h1>Official Policies &amp; Help</h1>
+        <p>Everything you need to understand your rights, your data, and how to reach us.</p>
+        <p class="meta">IrieFit · iOS &amp; Android · Effective April 24, 2026</p>
+      </div>
+    </section>
+
+    <div class="legal-cards">
+      <a href="privacy.html" class="legal-card" id="privacy">
+        <div class="legal-card-icon">🔒</div>
+        <h2>Privacy Policy</h2>
+        <p>How we collect, use, store, and protect your personal data — including workout history, physique photos, health data, and subscription information.</p>
+        <span class="legal-card-arrow">Read Policy</span>
+      </a>
+
+      <a href="terms.html" class="legal-card" id="terms">
+        <div class="legal-card-icon">📄</div>
+        <h2>Terms of Use</h2>
+        <p>The rules and agreements that govern your use of IrieFit, including subscriptions, user content, acceptable use, and liability.</p>
+        <span class="legal-card-arrow">Read Terms</span>
+      </a>
+    </div>
+
+    <div class="legal-support">
+      <h3>Need help?</h3>
+      <p>Our support team typically responds within 24 hours.</p>
+      <a href="mailto:support@iriefitwell.com" class="support-email">
+        ✉ support@iriefitwell.com
+      </a>
+    </div>
+
+    <div class="legal-meta">
+      Last updated: April 2026 &nbsp;·&nbsp; © 2026 IrieFit. All rights reserved.
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/icon.png" alt="IrieFit" class="footer-icon">
+          <span class="footer-name">IrieFit</span>
+        </div>
+        <nav class="footer-links">
+          <a href="/">Home</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="mailto:support@iriefitwell.com">Contact</a>
+        </nav>
+        <p class="footer-copy">© 2026 IrieFit. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
