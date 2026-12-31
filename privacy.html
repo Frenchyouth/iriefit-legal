@@ -248,8 +248,8 @@
       <div class="badge">Legal</div>
       <h1>IrieFit Privacy Policy</h1>
       <p class="meta">
-        <strong>Effective Date:</strong> April 7, 2026 &nbsp;·&nbsp;
-        <strong>Last Updated:</strong> April 2026
+        <strong>Effective Date:</strong> December 31, 2026 &nbsp;·&nbsp;
+        <strong>Last Updated:</strong> December 2026
       </p>
       <p style="margin:0; color:#64748b; font-size:15px;">
         IrieFit ("we," "our," or "us") respects your privacy. This Privacy Policy explains how we collect,
@@ -261,19 +261,26 @@
     <h2>1. Information We Collect</h2>
     <p>We may collect the following categories of information:</p>
     <ul>
-      <li><strong>Account Information:</strong> Name, email address, user ID, and login credentials.</li>
-      <li><strong>Fitness &amp; Usage Data:</strong> Workout logs, sets, reps, weights, training activity, progress history, performance analytics, and feature usage patterns.</li>
+      <li><strong>Account Information:</strong> Name, email address, user ID, login credentials, and, if you add them, a username and profile photo.</li>
+      <li><strong>Fitness &amp; Usage Data:</strong> Workout logs, sets, reps, weights, training activity, workout plans, personal records, body weight, water intake, progress history, and how hard a session felt.</li>
       <li><strong>Physique &amp; Photo Data:</strong> Progress photos you voluntarily upload and associated metadata such as timestamps and optional notes.</li>
-      <li><strong>Health-Related Data:</strong> If you grant permission, we may access health or activity information such as workouts, calories, steps, or related fitness data to power app features.</li>
+      <li><strong>Location Data:</strong> If you grant permission, your precise location while you record an outdoor run, walk, hike, or ride. See Section 6.</li>
+      <li><strong>Motion Data:</strong> Readings from your device's motion sensors, used during cardio sessions to tell whether you are moving.</li>
+      <li><strong>Health-Related Data:</strong> If you grant permission, information from Apple Health or Health Connect. See Section 5.</li>
+      <li><strong>Social Data:</strong> Friends, friend requests, squads, streak battles, reactions, and nudges, if you use these features. See Section 8.</li>
       <li><strong>Subscription &amp; Purchase Information:</strong> Subscription tier, purchase status, renewal and expiration dates, and restore status. Payment details are processed by Apple or Google — we do not store card numbers.</li>
-      <li><strong>Device &amp; Technical Information:</strong> Device type, operating system version, app version, diagnostic logs, and general crash or performance data used to improve stability.</li>
+      <li><strong>Device &amp; Technical Information:</strong> Device type, operating system version, app version, language, time zone, IP address, a push notification token if you allow notifications, and crash and error reports.</li>
+      <li><strong>App Usage:</strong> A small number of events about certain features, such as completing a challenge day or renaming a plan.</li>
     </ul>
 
     <!-- 2 -->
     <h2>2. How We Use Your Information</h2>
     <ul>
       <li>Provide workout tracking, progress analytics, and core app functionality</li>
+      <li>Record your outdoor route, distance, pace, and splits</li>
       <li>Store and display physique progress entries and comparisons</li>
+      <li>Write personalized workout feedback and tips (see Section 7)</li>
+      <li>Run friends, squads, and battles, and send the notifications you allow</li>
       <li>Manage subscriptions and gate premium features accordingly</li>
       <li>Authenticate users and keep accounts secure</li>
       <li>Improve app performance, reliability, and features over time</li>
@@ -291,7 +298,11 @@
     <p>
       We retain your data for as long as your account is active or as needed to provide services. When you delete
       your account, we remove your personal data from our systems within a reasonable timeframe, except where
-      retention is required by law or for legitimate business purposes (e.g., fraud prevention).
+      retention is required by law or for legitimate business purposes (e.g., fraud prevention). Items stop appearing in the friends activity feed after 14 days.
+    </p>
+    <p>
+      Some data, including your outdoor routes, is kept only on your device. Deleting the app removes it from that
+      device. If you back up your device, a copy may be included in that backup.
     </p>
 
     <!-- 4 -->
@@ -300,42 +311,130 @@
     <div class="providers-grid">
       <div class="provider-chip">
         <strong>Apple</strong>
-        <span>App Store billing, subscriptions &amp; Sign in with Apple</span>
+        <span>App Store billing, Sign in with Apple &amp; Apple Health</span>
       </div>
       <div class="provider-chip">
         <strong>Google</strong>
-        <span>Google Sign-In authentication &amp; Play Store billing</span>
+        <span>Google Sign-In, Play Store billing &amp; Health Connect</span>
       </div>
       <div class="provider-chip">
         <strong>RevenueCat</strong>
-        <span>Cross-platform subscription management</span>
+        <span>Subscription management</span>
       </div>
       <div class="provider-chip">
         <strong>Cloudinary</strong>
-        <span>Progress photo storage &amp; delivery</span>
+        <span>Progress &amp; profile photo storage</span>
       </div>
       <div class="provider-chip">
         <strong>MongoDB</strong>
-        <span>Database &amp; backend data storage</span>
+        <span>Database storage</span>
       </div>
       <div class="provider-chip">
-        <strong>Cloud Hosting</strong>
-        <span>Infrastructure &amp; backend services</span>
+        <strong>Railway</strong>
+        <span>Hosting for our backend services</span>
+      </div>
+      <div class="provider-chip">
+        <strong>Cloudflare</strong>
+        <span>Runs the exercise swap tips service</span>
+      </div>
+      <div class="provider-chip">
+        <strong>Mapbox</strong>
+        <span>Maps for outdoor activities</span>
+      </div>
+      <div class="provider-chip">
+        <strong>Anthropic</strong>
+        <span>AI that writes workout feedback &amp; tips</span>
+      </div>
+      <div class="provider-chip">
+        <strong>Sentry</strong>
+        <span>Crash &amp; error reports</span>
+      </div>
+      <div class="provider-chip">
+        <strong>PostHog</strong>
+        <span>Feature usage events</span>
+      </div>
+      <div class="provider-chip">
+        <strong>Expo</strong>
+        <span>Delivery of push notifications</span>
+      </div>
+      <div class="provider-chip">
+        <strong>Resend</strong>
+        <span>Account emails, such as password resets</span>
+      </div>
+      <div class="provider-chip">
+        <strong>ExerciseDB (RapidAPI)</strong>
+        <span>Exercise library &amp; search</span>
       </div>
     </div>
     <p>We do not grant these providers the right to use your data for their own marketing purposes.</p>
+    <p>
+      We do not show third-party ads. The usage events we send to PostHog do not include your name or email address.
+    </p>
 
     <!-- 5 -->
     <h2>5. Health Data</h2>
     <div class="callout">
       <strong>We do not sell health data.</strong> Health and fitness data accessed through device integrations (such as Apple Health or similar) is used solely to power in-app features and improve your personal experience.
     </div>
+    <p><strong>What we read, if you allow it:</strong> steps, active calories, distance, exercise time, body weight, heart rate, resting heart rate, heart rate variability, sleep, and workouts. The exact list depends on your device.</p>
+    <p><strong>What we write, if you allow it:</strong> the workouts and cardio sessions you complete in IrieFit, including their calories and distance, and sleep that you log.</p>
+    <p>
+      Most of this information is used only on your device, for example to work out your daily Readiness score.
+      Body weight and cardio personal records may also be saved to your IrieFit account, so they are available when
+      you sign in on another device. We do not use health data for advertising.
+    </p>
+    <p>
+      IrieFit's use of information received from Health Connect follows the Health Connect Permissions policy,
+      including the Limited Use requirements.
+    </p>
     <p>
       You can revoke health permissions at any time through your device's system settings (iOS: Settings → Privacy &amp; Security → Health; Android: Settings → Apps → IrieFit → Permissions).
     </p>
 
     <!-- 6 -->
-    <h2>6. Subscriptions &amp; Payments</h2>
+    <h2>6. Location Data</h2>
+    <p>
+      If you record an outdoor activity, IrieFit uses your precise location to draw your route and measure distance,
+      pace, and splits. If you allow it, recording continues while your screen is locked or you are using another app.
+      We use your location only while you are on the live tracking screen or an activity is being recorded.
+    </p>
+    <ul>
+      <li><strong>Your route stays on your device.</strong> We do not upload the route to our servers or show it to your friends.</li>
+      <li><strong>The summary is saved to your account.</strong> This is the activity type, distance, time, pace, effort, and calories. Friends may see it, depending on your sharing setting.</li>
+      <li><strong>Maps come from Mapbox.</strong> To show a map, Mapbox receives the area being viewed and your IP address. Its map software may also collect limited location and usage data under <a href="https://www.mapbox.com/legal/privacy">Mapbox's privacy policy</a>.</li>
+      <li><strong>Sharing is up to you.</strong> If you share an activity image that includes a map, the people you share it with can see where you were.</li>
+    </ul>
+    <p>
+      You can turn off location access at any time in your device settings. You can still log cardio without it, but live routes will not work.
+    </p>
+
+    <!-- 7 -->
+    <h2>7. Personalized Feedback and AI</h2>
+    <p>
+      Some feedback in IrieFit is written by artificial intelligence: your workout review, notes on your progress in an
+      exercise, plan check-ins, and exercise swap tips. To write it, we send relevant training details to Anthropic,
+      our AI provider. From version 1.4.2, the app asks for your permission first, sends
+      nothing unless you allow it, and lets you turn this off at any time in <em>Settings</em>. Earlier versions send
+      these details without asking, so please update to the latest version.
+    </p>
+    <ul>
+      <li><strong>What is sent:</strong> workout and plan names, exercises, sets, reps, weights, personal records, session length, muscle recovery estimates, how hard sessions felt, streak, fitness level, training goal, and language. If you put your name in a workout or plan name, it is included.</li>
+      <li><strong>What is not sent:</strong> your email address, photos, location or routes, or your sleep and heart rate data.</li>
+    </ul>
+    <p>AI feedback can be wrong. It is general fitness information, not medical advice.</p>
+
+    <!-- 8 -->
+    <h2>8. Friends and Social Features</h2>
+    <p>
+      Other signed-in IrieFit users can find you by searching for your name or username, or by entering your full email address. If you have
+      not set a name or username, the first part of your email address may be shown instead. Your friends may see your name, username, profile photo, streak,
+      completed workouts and cardio summaries, and personal records. Squad members and battle opponents can see
+      your progress in that squad or battle.
+    </p>
+    <p>You can stop sharing your activity in the friends feed at any time in <em>Settings</em>. Your progress photos are never shown to friends.</p>
+
+    <!-- 9 -->
+    <h2>9. Subscriptions &amp; Payments</h2>
     <p>
       In-app purchases and subscriptions are processed by the platform through which you subscribed — either
       the <strong>Apple App Store</strong> or <strong>Google Play Store</strong>. We do not store or have
@@ -350,16 +449,17 @@
       <li><strong>Android:</strong> Google Play → Profile → Payments &amp; subscriptions → Subscriptions</li>
     </ul>
 
-    <!-- 7 -->
-    <h2>7. Data Sharing</h2>
+    <!-- 10 -->
+    <h2>10. Data Sharing</h2>
     <p>
-      We do not sell your personal information. We only share data with third-party service providers who help
-      us operate, secure, and improve the app, and only to the extent necessary for those purposes. We may also
+      We do not sell your personal information. We share data with the service providers listed in Section 4, who help
+      us operate, secure, and improve the app, and only to the extent necessary for those purposes. Other IrieFit
+      users see the information described in Section 8. We may also
       disclose data when required by law, court order, or governmental authority.
     </p>
 
-    <!-- 8 -->
-    <h2>8. Account Deletion</h2>
+    <!-- 11 -->
+    <h2>11. Account Deletion</h2>
     <p>
       You can request deletion of your account and associated data at any time. We will remove your personal
       information from our active systems promptly upon request.
@@ -372,11 +472,11 @@
     </div>
     <p>
       Note: Subscription cancellations must be handled separately through your platform's subscription settings
-      (see Section 6). Deleting your account does not automatically cancel an active subscription.
+      (see Section 9). Deleting your account does not automatically cancel an active subscription.
     </p>
 
-    <!-- 9 -->
-    <h2>9. Your Privacy Rights</h2>
+    <!-- 12 -->
+    <h2>12. Your Privacy Rights</h2>
     <p>Depending on where you live, you may have the right to:</p>
     <ul class="rights-list">
       <li>Access your personal data</li>
@@ -394,32 +494,32 @@
       Area (GDPR) may have additional rights — contact us for more information.
     </p>
 
-    <!-- 10 -->
-    <h2>10. Children's Privacy</h2>
+    <!-- 13 -->
+    <h2>13. Children's Privacy</h2>
     <p>
       IrieFit is not intended for users under the age of 13. We do not knowingly collect personal information
       from children under 13. If you believe a child has provided us with personal information, please contact
       us and we will delete it promptly.
     </p>
 
-    <!-- 11 -->
-    <h2>11. Photos &amp; Camera Permissions</h2>
+    <!-- 14 -->
+    <h2>14. Photos &amp; Camera Permissions</h2>
     <p>
-      IrieFit may request access to your device camera or photo library solely to allow you to capture or
-      select progress photos for upload. We do not access your photos for any purpose other than features you
+      IrieFit may request access to your device camera or photo library to let you capture or
+      select progress photos and a profile picture. With your permission, it can also save images and videos you create to your photo library. We do not access your photos for any purpose other than features you
       explicitly initiate. You can revoke this permission at any time in your device settings.
     </p>
 
-    <!-- 12 -->
-    <h2>12. Changes to This Policy</h2>
+    <!-- 15 -->
+    <h2>15. Changes to This Policy</h2>
     <p>
       We may update this Privacy Policy from time to time to reflect changes in our practices, technology, or
       legal requirements. When we make material changes, we will update the "Last Updated" date at the top of
       this policy. Continued use of the app after updates constitutes acceptance of the revised policy.
     </p>
 
-    <!-- 13 -->
-    <h2>13. Contact Us</h2>
+    <!-- 16 -->
+    <h2>16. Contact Us</h2>
     <p>For privacy questions, data requests, or concerns, please reach out:</p>
     <div class="contact-box">
       <p>IrieFit Privacy &amp; Support</p>
